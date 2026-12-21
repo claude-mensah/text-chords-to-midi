@@ -1,2 +1,2 @@
-pretty_midi
-pychord
+pretty_midi>=0.2.10,<0.3
+pychord>=1.5,<2
