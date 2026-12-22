@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-chords-to-midi"
+version = "0.1.0"
+description = "Convert textual chord progressions (e.g. C G Am F) into playable MIDI files."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Claude Mensah" },
+]
+keywords = ["midi", "music", "chords", "chord-progression", "cli", "music-production"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: MIDI",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "pretty_midi>=0.2.10,<0.3",
+    "pychord>=1.5,<2",
+]
+
+[project.scripts]
+text-chords-to-midi = "chords2midi:main"
+
+[project.urls]
+Homepage = "https://mensahclaude.com"
+Repository = "https://github.com/claude-mensah/text-chords-to-midi"
+
+# Single-module layout: keep chords2midi.py at the repository root so the
+# existing imports (tests, `python chords2midi.py`) keep working unchanged.
+[tool.setuptools]
+py-modules = ["chords2midi"]
