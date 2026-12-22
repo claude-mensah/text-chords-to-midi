@@ -14,6 +14,14 @@ Originally developed as a Flask API for my website, I made it available here as 
 
 ## Installation
 
+Install from [PyPI](https://pypi.org/project/text-chords-to-midi/):
+
+```bash
+pip install text-chords-to-midi
+```
+
+Or run from source:
+
 ```bash
 git clone https://github.com/claude-mensah/text-chords-to-midi.git
 cd text-chords-to-midi
@@ -29,6 +37,15 @@ python chords2midi.py
 ```
 
 Command-line mode:
+
+Installed from PyPI:
+
+```bash
+text-chords-to-midi C G Am F
+text-chords-to-midi C G Am F --bpm 110 --instrument "Electric Piano 1" -o demo.mid
+```
+
+From source:
 
 ```bash
 python chords2midi.py C G Am F
@@ -61,6 +78,8 @@ I am Claude Mensah, also known as Elonm, based in Strasbourg, France. I work at 
 *Je suis Claude Mensah (Elonm), consultant en intelligence artificielle et cybersécurité à Strasbourg, et compositeur. Cet outil open source relie mes deux univers : le code et la musique.*
 
 - Official website: [mensahclaude.com](https://mensahclaude.com)
+- PyPI: [pypi.org/project/text-chords-to-midi](https://pypi.org/project/text-chords-to-midi/)
+- Browser demo: [huggingface.co/spaces/mensahclaude/text-chords-to-midi](https://huggingface.co/spaces/mensahclaude/text-chords-to-midi)
 - GhostLock, my open-source Android privacy tool: [github.com/claude-mensah/GhostLock](https://github.com/claude-mensah/GhostLock)
 - GitHub: [github.com/claude-mensah](https://github.com/claude-mensah)
 - LinkedIn: [linkedin.com/in/claude-mensah-a18408408](https://www.linkedin.com/in/claude-mensah-a18408408)
