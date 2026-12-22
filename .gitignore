@@ -7,3 +7,8 @@ __pycache__/
 # Generated MIDI files (keep the documented example)
 Masterpiece_*.mid
 !Masterpiece_C_G_Am_F.mid
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
